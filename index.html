@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etüt Patronu Gizlilik Politikası</title>
+<meta name="description" content="Etüt Patronu oyununun gizlilik politikası: oyun hiçbir kişisel veri toplamaz ve hiçbir yere göndermez. Oyun kaydı cihazınızda tutulur.">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1b1b1f;
+    --muted: #4a4a52;
+    --rule: #d9d9de;
+    --link: #0b4fb3;
+    --code-bg: #f1f1f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141417;
+      --fg: #ececf0;
+      --muted: #b9b9c2;
+      --rule: #3a3a42;
+      --link: #8ab8ff;
+      --code-bg: #24242a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+  }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2rem 0 0.5rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.35rem; }
+  .meta { color: var(--muted); }
+  .meta strong { color: var(--fg); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
+  a { color: var(--link); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--code-bg);
+    padding: 0.05em 0.3em;
+    border-radius: 0.25em;
+    overflow-wrap: anywhere;
+  }
+  @media print {
+    :root { --bg: #ffffff; --fg: #000000; --muted: #333333; --rule: #999999; --link: #000000; --code-bg: transparent; }
+    body { font-size: 11pt; line-height: 1.5; }
+    main { max-width: none; padding: 0; }
+    h2 { break-after: avoid; page-break-after: avoid; }
+    li, p { orphans: 3; widows: 3; }
+    a { text-decoration: none; }
+    a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Etüt Patronu Gizlilik Politikası</h1>
+
+<p class="meta">
+<strong>Yürürlük ve son güncelleme:</strong> 15 Aralık 2026 · <strong>Politika sürümü:</strong> 1.0<br>
+<strong>Uygulama:</strong> Etüt Patronu (Android, uygulama kimliği <code>com.birincibizden.etut_patronu</code>)<br>
+<strong>Geliştirici ve veri sorumlusu:</strong> Mehmet ACAR (Google Play geliştirici adı: MeoACAR), Buca/İzmir<br>
+<strong>İletişim:</strong> <a href="mailto:meofeat@gmail.com">meofeat@gmail.com</a>
+</p>
+
+<p>Bu metin, Etüt Patronu oyununun kişisel verilerinizle ne yaptığını sade bir dille anlatır.
+Kısa cevap: <strong>Oyun hiçbir kişisel veri toplamaz ve hiçbir yere göndermez.</strong> Yalnızca bize e-posta
+yazarsanız, kapalı teste katılırsanız ya da Play'de yorum yazarsanız bazı bilgilerinizi görürüz
+(6. bölüm).</p>
+
+<hr>
+
+<h2 id="kisaca">1. Kısaca</h2>
+
+<ul>
+<li>Oyunda hesap, üyelik ya da giriş yoktur.</li>
+<li>Oyun internete bağlanmaz. Android sürümü internet izni bile istemez.</li>
+<li>Reklam, analiz ya da çökme raporlama aracı yoktur. Reklam kimliği ya da cihaz kimliği
+kullanılmaz.</li>
+<li>Bildirim, titreşim, konum, rehber, kamera, mikrofon ya da fotoğraf izni istenmez.</li>
+<li>Oyun kaydınız cihazınızda tutulur. Oyun onu bize ya da bir sunucuya göndermez. (Android
+yedeklemesi için <a href="#yedekleme">3. bölüme</a> bakın.)</li>
+<li>Ligdeki rakipler yapay kurumlardır. Sıralamalar cihazınızda hesaplanır.</li>
+</ul>
+
+<h2 id="cihaz">2. Cihazınızda tutulan bilgiler</h2>
+
+<p>Oyunun kaldığı yerden devam etmesi için şunlar uygulamanın cihazdaki kendi alanında saklanır:</p>
+
+<ul>
+<li>Oyun ilerlemesi: kurum, şubeler, kurgusal öğrenci ve hocalar, kasa, lig, görevler, başarımlar
+ve sayaçlar. Oyuna başladığınız, kaydın yazıldığı ve oyunu en son açtığınız zaman. Rastgele bir
+kayıt numarası (cihaz kimliği değildir).</li>
+<li>Ayarlar: günlük olay sınırı, lig grup boyutu, azaltılmış hareket, afişte tam ad.</li>
+<li>Sizin yazdığınız ya da seçtiğiniz adlar: kurum, şube, semt, üniversite ve kitap adları; il ve
+ilçe. Kendi adınızı ya da kişisel bir bilgiyi yazmamanızı öneririz.</li>
+</ul>
+
+<p>Öğrenci, veli, hoca ve rakip kurum adları kurgusaldır; gerçek kişi ve kurumlarla benzerlik tesadüftür. İl
+adları Türkiye'nin gerçek illeridir. Oyunun önerdiği ilçe ve semt adları geneldir.</p>
+
+<p><strong>Silmek için:</strong> Oyunda kaydı silen bir düğme yoktur. Uygulamayı kaldırın ya da Android
+ayarlarından uygulamanın verilerini temizleyin. Kayıt, oyunun tuttuğu en fazla 5 yedek ve
+okunamayan eski kayıtlar cihazdan kalıcı olarak silinir. Google yedeği için <a href="#yedekleme">3. bölüme</a> bakın.</p>
+
+<h2 id="yedekleme">3. Android yedeklemesi</h2>
+
+<p>Android'in yedekleme özelliği açıksa oyun kaydı Google hesabınızdaki cihaz yedeğine girebilir ve
+yeni telefona geçerken uygulama verilerini aktarmayı seçerseniz oraya kopyalanabilir. Geliştirici
+olarak bu yedeğe erişimimiz yoktur.</p>
+
+<p>Oyunu kaldırsanız da yedekte bir kopya kalabilir ve yeniden yüklediğinizde kayıt geri gelebilir.
+Yedeklemeyi telefonunuzun ayarlarından kapatabilir, yedeği Google hesabınızın yedek ayarlarından
+(ör. Google Drive &gt; Yedekler) silebilirsiniz. Oradan silme, yalnızca oyunun değil o cihazın
+bütün yedeğini siler.</p>
+
+<h2 id="paylasim">4. Paylaşım ve panoya kopyalama</h2>
+
+<p>Afiş ekranındaki "Metni kopyala" düğmesi yalnızca paylaşım metnini panoya kopyalar. Metinde kurum
+adınız, iliniz, afişe yazdığınız başlık ve kurgusal bir öğrenci adı olabilir. Nereye yapıştıracağınıza siz karar verirsiniz.</p>
+
+<p>Oyundaki "Paylaş" ve "Görseli hazırla" düğmeleri görseli yalnızca oyun açıkken uygulamanın
+belleğinde hazırlar. Görsel galeriye ya da dosyaya kaydedilmez, hiçbir yere gönderilmez ve oyun
+kapanınca silinir. Oyun panoyu kendiliğinden okumaz.</p>
+
+<h2 id="google-play">5. Google Play</h2>
+
+<p>Uygulamayı Google Play'den indirdiğinizde Google'ın kendi <a href="https://policies.google.com/privacy">gizlilik politikası</a> da geçerlidir.
+Google Play bize yükleme sayısı gibi toplu istatistikler ve çökme raporları gösterir. Çökme
+raporları yalnızca teşhis verisi paylaşmayı kabul edenlerden gelir. Bunlarda cihaz modeli gibi
+teknik bilgiler olur; adınız ya da e-postanız olmaz.</p>
+
+<h2 id="eposta-test">6. Bize yazdığınızda ve kapalı testte</h2>
+
+<p>Geliştirici olarak yalnızca şu durumlarda bazı bilgilerinizi görürüz:</p>
+
+<ul>
+<li><strong>E-posta:</strong> Bize yazarsanız e-posta adresinizi, varsa adınızı ve mesajınızı görürüz. Bunları
+yalnızca yanıt vermek ve hataları düzeltmek için kullanırız.</li>
+<li><strong>Kapalı test:</strong> Verdiğiniz Google hesabı e-posta adresini, yalnızca size test erişimi açmak için
+Google Play Console'daki test listesine ekleriz.</li>
+<li><strong>Play Store yorumları:</strong> Yorumunuzu ve Google'ın gösterdiği adınızı görürüz.</li>
+<li><strong>Test mesaj grubu:</strong> Kapalı test için bir mesajlaşma grubu açarsak katılmak isteğe bağlıdır.
+Grupta adınızı, telefon numaranızı ve yazdıklarınızı grup üyeleri ve biz görürüz. Bunları yalnızca
+test geri bildirimi için kullanırız; test bitince grubu kapatırız.</li>
+</ul>
+
+<p>Bu bilgileri satmayız, reklam için kullanmayız ve kimseyle paylaşmayız. Hizmeti sağlayan Google
+(Gmail ve Google Play Console) ile kanunen zorunlu durumlar bunun dışındadır.</p>
+
+<p><strong>Saklama ve güvenlik:</strong> E-postaları konu kapandıktan sonra en geç 1 yıl içinde sileriz. Test
+listesindeki adresinizi test bitince ya da siz istediğinizde en geç 30 gün içinde çıkarırız. Bu
+bilgiler yalnızca geliştiricinin erişebildiği Google hesabında durur. Oyun kaydı ise Android'in bu
+uygulamaya ayırdığı özel alandadır; başka uygulamalar onu okuyamaz.</p>
+
+<h2 id="cocuklar">7. Çocuklar</h2>
+
+<p>Oyun 13 yaş ve üzeri için tasarlanmıştır. Oyun yaşınızı sormaz ve kimseden kişisel veri toplamaz.
+13 yaşından küçük birinin bize yazdığını fark edersek, yanıtladıktan sonra o e-postayı sileriz.</p>
+
+<h2 id="kvkk">8. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK)</h2>
+
+<p>Veri sorumlusu, üstte adı yazılı geliştiricidir (Buca/İzmir). Oyun kaydı bize ulaşmaz. İşlediğimiz
+kişisel veriler yalnızca <a href="#eposta-test">6. bölümde</a> anlatılanlardır. Bunları doğrudan sizden, e-posta ve Google
+Play Console aracılığıyla, kısmen otomatik yollarla alırız.</p>
+
+<p>Hukuki sebepler (KVKK md. 5/2): e-postanızı yanıtlamak için meşru menfaat (f); test erişimi için
+sözleşmenin kurulması ve ifası (c); KVKK başvurunuzu yanıtlamak için hukuki yükümlülük (ç).
+Gmail ve Google Play Console Google'ın hizmetleri olduğundan bu bilgiler Google'ın yurt dışındaki
+sunucularında da tutulabilir.</p>
+
+<p>KVKK md. 11 uyarınca şu haklarınız vardır: verinizin işlenip işlenmediğini, işlenme amacını ve
+amaca uygun kullanılıp kullanılmadığını öğrenme; bilgi isteme; yurt içinde ya da yurt dışında
+aktarıldığı üçüncü kişileri bilme; düzeltilmesini, silinmesini ya da yok edilmesini ve bunun
+aktarılanlara bildirilmesini isteme; yalnızca otomatik analizle aleyhinize çıkan sonuca itiraz
+etme; kanuna aykırı işleme yüzünden uğradığınız zararın giderilmesini isteme.</p>
+
+<p>Başvurunuzu Türkçe olarak <a href="mailto:meofeat@gmail.com">meofeat@gmail.com</a> adresine gönderebilirsiniz. Yazılı başvuru için posta
+adresimizi e-postayla bildiririz. Başvurunuzu en geç 30 gün içinde ücretsiz sonuçlandırırız.</p>
+
+<h2 id="degisiklikler">9. Değişiklikler</h2>
+
+<p>İleride oyuna reklam, satın alma, bulut kaydı ya da analiz aracı eklenirse, bu değişiklik
+<strong>yürürlüğe girmeden önce</strong> politika güncellenir: hangi verinin, hangi amaçla, kimlerle işleneceği
+yazılır ve gerekirse izniniz istenir. Önemli değişiklikleri mağaza sürüm notlarında da duyururuz.
+Güncel sürüm her zaman bu sayfadadır.</p>
+
+<p><strong>Değişiklik geçmişi:</strong> 1.0 (15 Aralık 2026): İlk yayın.</p>
+
+<h2 id="iletisim">10. İletişim</h2>
+
+<p>Gizlilikle ilgili soru ve başvurularınız için: <strong><a href="mailto:meofeat@gmail.com">meofeat@gmail.com</a></strong></p>
+</main>
+</body>
+</html>
